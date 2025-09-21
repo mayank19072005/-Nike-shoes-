@@ -1,0 +1,6 @@
+ .Photo {
+    position: absolute;   /* positions relative to nearest positioned ancestor (or viewport) */
+    top: 100px;               /* top edge of the page */
+    right: 0;             /* right edge of the page */
+    margin: 20px;         /* optional spacing from edges */
+}
